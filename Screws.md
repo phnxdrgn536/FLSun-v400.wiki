@@ -2,6 +2,4 @@ there have been a LOT of people saying that their printer has loose hardware whi
 <br>
 ![V400 motor back](https://user-images.githubusercontent.com/120244371/213898978-8a939927-e236-40f0-bda6-e300ef187bf1.jpg)
 ![V400 motor front](https://user-images.githubusercontent.com/120244371/213898982-ed5b8ec1-8630-4829-afa8-9c27e58090fb.jpg)
-![V400 motor](https://user-images.githubusercontent.com/120244371/213898984-7dfafb1b-7432-469d-9d3f-02fbbff5cbcd.jpg)<br>
-<br>
-
+![V400 motor](https://user-images.githubusercontent.com/120244371/213898984-7dfafb1b-7432-469d-9d3f-02fbbff5cbcd.jpg)
