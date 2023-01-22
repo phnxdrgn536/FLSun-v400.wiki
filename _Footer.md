@@ -1,0 +1,2 @@
+If you like my work, don't hesitate to support me by buying me a 🍺 or a ☕. Thank you 🙂<br>
+ [ ![Download](https://viatesting.files.wordpress.com/2020/03/paypal-donate-button.png) ](https://www.paypal.me/phnxdrgn536)
