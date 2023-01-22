@@ -1,6 +1,7 @@
 # Welcome
 
 * [Home](https://github.com/phnxdrgn536/FLSun-v400/wiki)
+* [Tools](https://github.com/phnxdrgn536/FLSun-v400/wiki/tools)
 
 # [Mechanical](https://github.com/phnxdrgn536/FLSun-v400/wiki/mechanical)
 
