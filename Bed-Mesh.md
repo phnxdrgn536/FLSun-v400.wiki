@@ -28,7 +28,7 @@ The illustration below shows how the probed points are generated. As you can see
 
 ## Changing the default probe pattern<br>
 <br>
-To change the default probe pattern from 5X5 to 9X9, 11X11, ...23X23 simply change the "Round_probe_count" to what you would like this value to be squared. If you were to change this value to 15, then you would set up a probe pattern of 15X15. **Note**: due to the origin of the build plate being the center of the bed this value has to be an odd number. 0,0 is a probe point and is added to the pattern. since these patterns are squared the number of probe points have to be even on either side of this center point on the X/Y axis.
+To change the default probe pattern from 5X5 to 9X9, 11X11, ...23X23 simply change the "Round_probe_count" to what you would like this value to be squared. If you were to change this value to 15, then you would set up a probe pattern of 15X15. <b>NOTE</b>: due to the origin of the build plate being the center of the bed this value has to be an odd number. 0,0 is a probe point and is added to the pattern. since these patterns are squared the number of probe points have to be even on either side of this center point on the X/Y axis.
 
 ## Bed mesh procedure
 From the home screen press "Configuration->Calibrations->Bed Mesh"<br>
