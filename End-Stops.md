@@ -1,3 +1,7 @@
+# Note:<br>
+This guide uses an official build of Klipper and therefore may have different screens or screens that you may be missing altogether IF you have not already swapped out FLSun's build of Klipper for the official build.
+
+## calibration
 This document describes Klipper's stepper phase adjusted endstop system. This functionality can improve the accuracy of traditional endstop switches. It is most useful when using a Trinamic stepper motor driver that has run-time configuration.
 
 A typical endstop switch has an accuracy of around 100 microns. (Each time an axis is homed the switch may trigger slightly earlier or slightly later.) Although this is a relatively small error, it can result in unwanted artifacts. In particular, this positional deviation may be noticeable when printing the first layer of an object. In contrast, typical stepper motors can obtain significantly higher precision.
