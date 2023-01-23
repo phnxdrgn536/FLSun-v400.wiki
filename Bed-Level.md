@@ -19,5 +19,5 @@ The printer will then ask you to verify the leveling switch is installed, Press 
 
 After the first leveling is completed, the printer will restart and display the homepage. Data is automatically saved
 
-Continue to [Bed Mesh](https://github.com/phnxdrgn536/FLSun-v400/wiki/Bed-Mesh) calibration.
+## Continue to [Bed Mesh](https://github.com/phnxdrgn536/FLSun-v400/wiki/Bed-Mesh) calibration.
 
