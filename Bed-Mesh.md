@@ -33,4 +33,10 @@ From the home screen press "Configuration->Calibrations->Bed Mesh"<br>
 ![Klipper Configs](https://user-images.githubusercontent.com/120244371/214104452-8ca16fc2-c426-4eb4-99b3-ae88d9d20b3a.JPG)
 ![bed mesh](https://user-images.githubusercontent.com/120244371/214104519-eadafa99-24ea-423e-a00e-09e6bad7e96a.jpg)
 
+The printer will then ask you to verify the leveling switch is installed, Press continue<br>
+<br>
+![sensor plugin](https://user-images.githubusercontent.com/120244371/214083947-90643925-cf66-4d70-b241-e4d26f15b31f.jpg)<br>
+<br>
+After the first leveling is completed, the printer will restart and display the homepage. Data is automatically saved
 
+## Continue to [Z-offset](https://github.com/phnxdrgn536/FLSun-v400/wiki/Z-Offset) calibration.
