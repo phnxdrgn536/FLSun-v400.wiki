@@ -14,9 +14,10 @@ At this point you will want to press Configuration->Calibrations->Calibrate on y
 ![Klipper Configs](https://user-images.githubusercontent.com/120244371/214081676-e3a5c3a1-0d81-417b-8160-d38cb2928ee3.JPG)
 ![calibrate](https://user-images.githubusercontent.com/120244371/214083253-9fcfde25-cffb-42ad-9bff-ade6688cfeaf.jpg)<br><br>
 
-The printer will then ask you to verify the leveling switch is installed, Press continue
-![sensor plugin](https://user-images.githubusercontent.com/120244371/214083947-90643925-cf66-4d70-b241-e4d26f15b31f.jpg)<br> <br>
-
+The printer will then ask you to verify the leveling switch is installed, Press continue<br>
+<br>
+![sensor plugin](https://user-images.githubusercontent.com/120244371/214083947-90643925-cf66-4d70-b241-e4d26f15b31f.jpg)<br>
+<br>
 After the first leveling is completed, the printer will restart and display the homepage. Data is automatically saved
 
 ## Continue to [Bed Mesh](https://github.com/phnxdrgn536/FLSun-v400/wiki/Bed-Mesh) calibration.
