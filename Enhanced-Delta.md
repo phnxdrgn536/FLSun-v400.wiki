@@ -45,7 +45,7 @@ The final measurements are of the outer pillars. Start by measuring the distance
 
 ![delta-outer-pillar](https://user-images.githubusercontent.com/120244371/214378982-31dd61b0-8a56-45f5-8812-d9032e338c24.jpg)
 
-Then go counterclockwise and measure the remaining outer pillars (pillar across from C along the line to B, B pillar along the line to pillar across from A, etc.).
+Then go counterclockwise and measure the remaining outer pillars (pillar across from C along the line to B, B pillar along the line to pillar across from A, etc.).<br>
 ![delta_cal_e_step4](https://user-images.githubusercontent.com/120244371/214379239-15c5b912-c860-4aba-b05b-eafdc2eabde1.png)
 
 And enter them into Klipper:<br>
