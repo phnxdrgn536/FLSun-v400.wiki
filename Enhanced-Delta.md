@@ -13,7 +13,7 @@ Print the test object and wait for it to fully cool. The commands described belo
 
 If possible, perform the measurements described below while the object is still attached to the print bed, but don't worry if the part detaches from the bed - just try to avoid bending the object when performing the measurements.
 
-Start by measuring the distance between the center pillar and the pillar next to the "A" label (which should also be pointing towards the "A" tower).
+Start by measuring the distance between the center pillar and the pillar next to the "A" label (which should also be pointing towards the "A" tower).<br>
 ![delta-a-distance](https://user-images.githubusercontent.com/120244371/214376783-a9ab6c6b-6827-4a40-8c36-e9a1837b7259.jpg)
 
 Then go counterclockwise and measure the distances between the center pillar and the other pillars (distance from center to pillar across from C label, distance from center to pillar with B label, etc.).<br>
@@ -23,11 +23,11 @@ Enter these parameters into Klipper with a comma separated list of floating poin
 `DELTA_ANALYZE CENTER_DISTS=<a_dist>,<far_c_dist>,<b_dist>,<far_a_dist>,<c_dist>,<far_b_dist>`<br>
 Provide the values without spaces between them.
 
-Then measure the distance between the A pillar and the pillar across from the C label.
+Then measure the distance between the A pillar and the pillar across from the C label.<br>
 
 ![delta-outer-distance](https://user-images.githubusercontent.com/120244371/214377524-e421ddd2-213d-4363-82d8-7cf13344516a.jpg)
 
-Then go counterclockwise and measure the distance between the pillar across from C to the B pillar, the distance between the B pillar and the pillar across from A, and so on.
+Then go counterclockwise and measure the distance between the pillar across from C to the B pillar, the distance between the B pillar and the pillar across from A, and so on.<br>
 
 ![delta_cal_e_step2](https://user-images.githubusercontent.com/120244371/214377591-722b7ff1-6c26-47a4-8016-bf96751884be.png)
 
